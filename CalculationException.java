@@ -1,0 +1,6 @@
+// Custom exception for calculator errors
+public class CalculationException extends Exception {
+    public CalculationException(String message) {
+        super(message);
+    }
+}
